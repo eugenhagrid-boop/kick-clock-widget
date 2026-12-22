@@ -16,10 +16,9 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - name: Check SDK and licenses
-        run: |
-          ls -la "$ANDROID_HOME" || true
-          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
       - name: Build APK
         run: gradle assembleDebug --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
