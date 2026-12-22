@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">KickClock</string>
+    <string name="pin_widget">Добавить виджет на экран</string>
+</resources>
